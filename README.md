@@ -23,7 +23,7 @@ A nature-inspired productivity application developed as a collaborative project 
 - Designed the timer layout, navigation, and activity cards
 - Collaborated through GitHub branches and pull requests
 
-[Live Demo](https://anishlamichhane1.github.io/FOCUS-App-VF) | [Team Repository](https://github.com/CMPSC3943FA26/Team-2---Focus-App)
+[Live Demo](https://anishlamichhane1.github.io/FOCUS-App-VF) | [Team Repository](https://github.com/CMPSC3943FA26/Team-2---Focus-App) | [My Contribution (Merged PR)](https://github.com/CMPSC3943FA26/Team-2---Focus-App/pull/90)
 
 ## 🛠️ Technologies & Tools
 
