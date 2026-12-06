@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Eva! ✨
 
-<!--
-**evazsubu/evazsubu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at East Central University with an interest in Artificial Intelligence, Machine Learning, and Software Development.
 
-Here are some ideas to get you started:
+## 🌱 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Pursuing a B.S. in Computer Science
+- Interested in AI and Machine Learning
+- Exploring software development and user interface design
+
+## 💻 Featured Projects
+
+### 🌸 Focus — Study & Productivity App
+
+A nature-inspired productivity application developed as a collaborative project for my Software Design and Development course.
+
+**Role:** UI Designer & Frontend Contributor
+
+**My contributions:**
+- Designed the user interface using HTML and CSS
+- Developed the Nature Calm visual theme and color palette
+- Designed the timer layout, navigation, and activity cards
+- Collaborated through GitHub branches and pull requests
+
+[Live Demo](https://anishlamichhane1.github.io/FOCUS-App-VF) | [Team Repository](https://github.com/CMPSC3943FA26/Team-2---Focus-App)
+
+## 🛠️ Technologies & Tools
+
+HTML • CSS • Git • GitHub • VS Code
