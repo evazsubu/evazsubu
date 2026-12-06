@@ -12,7 +12,7 @@ I'm a Computer Science student at East Central University with an interest in Ar
 
 ### 🌸 Focus — Study & Productivity App
 
-![Focus App UI Design](Focus-app.png)
+![Focus App UI Design](Focus-app-final.png)
 A nature-inspired productivity application developed as a collaborative project for my Software Design and Development course.
 
 **Role:** UI Designer & Frontend Contributor
